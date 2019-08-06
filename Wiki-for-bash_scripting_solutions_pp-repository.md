@@ -1,0 +1,1 @@
+This is a wiki created in support of the bash_scripting_solutions_pp repository.
